@@ -2,9 +2,13 @@
 
 MCP server untuk modem Huawei **EG8041V5** (GPON ONT, Biznet) lewat web admin. Dipakai untuk membaca status modem dari asisten AI atau MCP client, tanpa membuka browser.
 
-![Foto modem Huawei EG8041V5](docs/images/modem-eg8041v5.jpg)
+![Foto produk Huawei EG8041V5](docs/images/product-eg8041v5-1.png)
 
-![Menu admin modem Huawei EG8041V5 (informasi sensitif disamarkan)](docs/images/menu-admin-eg8041v5.png)
+![Foto produk Huawei EG8041V5 (2)](docs/images/product-eg8041v5-2.png)
+
+![Foto produk Huawei EG8041V5 (3)](docs/images/product-eg8041v5-3.png)
+
+*Foto produk EG8041V5 diambil dari halaman produk resmi Huawei Enterprise (e.huawei.com). Hanya untuk referensi, bukan milik repo ini.*
 
 ## Deskripsi modem
 
